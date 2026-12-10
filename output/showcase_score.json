@@ -1,0 +1,1980 @@
+{
+  "total_pieces": 1,
+  "estimated_total_sec": 284.0,
+  "pieces": [
+    {
+      "id": "orpheus_eurydice",
+      "title": "Orpheus and Eurydice",
+      "author": "Josephine Preston Peabody — Old Greek Folk Stories Told Anew",
+      "pause_after_sec": 7.0,
+      "macro": {
+        "scene": {
+          "tension": 0.9404,
+          "warmth": 0.8866,
+          "claustrophobia": 0.8721,
+          "spaciousness": 0.6037,
+          "lyricism": 0.5721,
+          "kinetic": 0.5691,
+          "luminosity": 0.0999
+        },
+        "prosody": {
+          "percussiveness": 0.8333,
+          "fluidity": 0.3295,
+          "breath": 0.4167,
+          "rubato": 0.3667,
+          "complexity": 0.4457,
+          "word_count": 15
+        },
+        "image": "assets/pic1.jpg",
+        "plate_label": null,
+        "plate_subtitle": null,
+        "music": {
+          "mode": "dorian",
+          "bpm": 94.4,
+          "instruments": {
+            "ch1_pad_strings": 0.38,
+            "ch2_felt_piano": 0.72,
+            "ch3_marimba_bright": 0.0,
+            "ch4_harp_glass": 0.0,
+            "ch5_reese_bass": 0.525,
+            "ch6_dark_pulse": 0.597
+          }
+        }
+      },
+      "sentences": [
+        {
+          "index": 0,
+          "act": 1,
+          "progress": 0.021,
+          "text": "When gods and shepherds piped and the stars sang, that was the day of musicians!",
+          "duration_sec": 4.92,
+          "scene": {
+            "tension": 0.9404,
+            "warmth": 0.8866,
+            "claustrophobia": 0.8721,
+            "spaciousness": 0.6037,
+            "lyricism": 0.5721,
+            "kinetic": 0.5691,
+            "luminosity": 0.0999
+          },
+          "prosody": {
+            "percussiveness": 0.8333,
+            "fluidity": 0.3295,
+            "breath": 0.4167,
+            "rubato": 0.3667,
+            "complexity": 0.4457,
+            "word_count": 15
+          },
+          "music": {
+            "mode": "dorian",
+            "bpm": 94.4,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.525,
+              "ch6_dark_pulse": 0.597
+            },
+            "chord": "Dm9",
+            "tensions": [
+              "9"
+            ]
+          },
+          "image": "assets/pic1.jpg"
+        },
+        {
+          "index": 1,
+          "act": 1,
+          "progress": 0.043,
+          "text": "But the triumph of Phoebus Apollo himself was not so wonderful as the triumph of a mortal man who lived on earth, though some say that he came of divine lineage.",
+          "duration_sec": 7.21,
+          "scene": {
+            "tension": 0.7135,
+            "claustrophobia": 0.5129,
+            "warmth": 0.4254,
+            "lyricism": 0.2374,
+            "kinetic": 0.2209,
+            "luminosity": 0.015,
+            "spaciousness": 0.0004
+          },
+          "prosody": {
+            "percussiveness": 0.3919,
+            "fluidity": 0.389,
+            "breath": 0.8611,
+            "rubato": 0.1774,
+            "complexity": 0.4276,
+            "word_count": 31
+          },
+          "music": {
+            "mode": "dorian",
+            "bpm": 72.0,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.683,
+              "ch6_dark_pulse": 0.573
+            },
+            "chord": "Dm",
+            "tensions": []
+          },
+          "image": "assets/pic1.jpg"
+        },
+        {
+          "index": 2,
+          "act": 1,
+          "progress": 0.064,
+          "text": "This was Orpheus, that best of harpers, who went with the Grecian heroes of the great ship Argo in search of the Golden Fleece.",
+          "duration_sec": 6.84,
+          "scene": {
+            "tension": 0.9612,
+            "lyricism": 0.9275,
+            "warmth": 0.927,
+            "claustrophobia": 0.9132,
+            "kinetic": 0.8906,
+            "spaciousness": 0.7286,
+            "luminosity": 0.6313
+          },
+          "prosody": {
+            "percussiveness": 0.4895,
+            "fluidity": 0.2592,
+            "breath": 0.6667,
+            "rubato": 0.4583,
+            "complexity": 0.4232,
+            "word_count": 24
+          },
+          "music": {
+            "mode": "dorian",
+            "bpm": 94.9,
+            "instruments": {
+              "ch1_pad_strings": 0.581,
+              "ch2_felt_piano": 0.744,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.572
+            },
+            "chord": "Dm911",
+            "tensions": [
+              "9",
+              "11"
+            ]
+          },
+          "image": "assets/pic1.jpg"
+        },
+        {
+          "index": 3,
+          "act": 1,
+          "progress": 0.085,
+          "text": "After his return from the quest, he married Eurydice, and they were as happy as people can be who love each other and every one else.",
+          "duration_sec": 7.16,
+          "scene": {
+            "warmth": 0.9694,
+            "lyricism": 0.9327,
+            "spaciousness": 0.903,
+            "kinetic": 0.8572,
+            "luminosity": 0.7971,
+            "tension": 0.7694,
+            "claustrophobia": 0.4866
+          },
+          "prosody": {
+            "percussiveness": 0.2381,
+            "fluidity": 0.2511,
+            "breath": 0.7222,
+            "rubato": 0.4231,
+            "complexity": 0.4231,
+            "word_count": 26
+          },
+          "music": {
+            "mode": "dorian",
+            "bpm": 90.9,
+            "instruments": {
+              "ch1_pad_strings": 0.745,
+              "ch2_felt_piano": 0.761,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.654,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.0
+            },
+            "chord": "Dm911",
+            "tensions": [
+              "9",
+              "11"
+            ]
+          },
+          "image": "assets/pic1.jpg"
+        },
+        {
+          "index": 4,
+          "act": 1,
+          "progress": 0.106,
+          "text": "The very wild beasts loved them, and the trees clustered about their home as if they were watered with music.",
+          "duration_sec": 5.71,
+          "scene": {
+            "warmth": 0.9043,
+            "kinetic": 0.8453,
+            "claustrophobia": 0.8004,
+            "tension": 0.7667,
+            "lyricism": 0.5801,
+            "luminosity": 0.0366,
+            "spaciousness": 0.029
+          },
+          "prosody": {
+            "percussiveness": 0.5808,
+            "fluidity": 0.2521,
+            "breath": 0.5556,
+            "rubato": 0.275,
+            "complexity": 0.4996,
+            "word_count": 20
+          },
+          "music": {
+            "mode": "dorian",
+            "bpm": 99.3,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.453,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.582
+            },
+            "chord": "Dm79",
+            "tensions": [
+              "7",
+              "9"
+            ]
+          },
+          "image": "assets/pic1.jpg"
+        },
+        {
+          "index": 5,
+          "act": 2,
+          "progress": 0.128,
+          "text": "But even the gods themselves were not always free from sorrow, and one day misfortune came upon that harper Orpheus whom all men loved to honor.",
+          "duration_sec": 6.97,
+          "scene": {
+            "tension": 0.9797,
+            "claustrophobia": 0.9535,
+            "lyricism": 0.8909,
+            "kinetic": 0.8517,
+            "spaciousness": 0.7778,
+            "warmth": 0.6854,
+            "luminosity": 0.2984
+          },
+          "prosody": {
+            "percussiveness": 0.2517,
+            "fluidity": 0.6962,
+            "breath": 0.7222,
+            "rubato": 0.2115,
+            "complexity": 0.5357,
+            "word_count": 26
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 87.4,
+            "instruments": {
+              "ch1_pad_strings": 0.708,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.6
+            },
+            "chord": "Bdim7b911",
+            "tensions": [
+              "7",
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic1.jpg"
+        },
+        {
+          "index": 6,
+          "act": 2,
+          "progress": 0.149,
+          "text": "Eurydice, his lovely wife, as she was wandering with the nymphs, unwittingly trod upon a serpent in the grass.",
+          "duration_sec": 6.27,
+          "scene": {
+            "tension": 0.9687,
+            "claustrophobia": 0.9503,
+            "lyricism": 0.9203,
+            "kinetic": 0.9194,
+            "warmth": 0.9159,
+            "spaciousness": 0.5876,
+            "luminosity": 0.5615
+          },
+          "prosody": {
+            "percussiveness": 0.4545,
+            "fluidity": 0.562,
+            "breath": 0.5278,
+            "rubato": 0.8684,
+            "complexity": 0.5417,
+            "word_count": 19
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 96.4,
+            "instruments": {
+              "ch1_pad_strings": 0.583,
+              "ch2_felt_piano": 0.763,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.581
+            },
+            "chord": "Bdim7b9",
+            "tensions": [
+              "7",
+              "b9"
+            ]
+          },
+          "image": "assets/pic1.jpg"
+        },
+        {
+          "index": 7,
+          "act": 2,
+          "progress": 0.17,
+          "text": "Surely, if Orpheus had been with her, playing upon his lyre, no creature could have harmed her.",
+          "duration_sec": 6.01,
+          "scene": {
+            "warmth": 0.9494,
+            "lyricism": 0.9288,
+            "tension": 0.856,
+            "claustrophobia": 0.849,
+            "luminosity": 0.6528,
+            "kinetic": 0.6187,
+            "spaciousness": 0.5869
+          },
+          "prosody": {
+            "percussiveness": 0.1852,
+            "fluidity": 0.303,
+            "breath": 0.4722,
+            "rubato": 0.9706,
+            "complexity": 0.4987,
+            "word_count": 17
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 84.4,
+            "instruments": {
+              "ch1_pad_strings": 0.542,
+              "ch2_felt_piano": 0.809,
+              "ch3_marimba_bright": 0.452,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.0
+            },
+            "chord": "Bdim7b9",
+            "tensions": [
+              "7",
+              "b9"
+            ]
+          },
+          "image": "assets/pic1.jpg"
+        },
+        {
+          "index": 8,
+          "act": 2,
+          "progress": 0.191,
+          "text": "But Orpheus came too late.",
+          "duration_sec": 3.23,
+          "scene": {
+            "claustrophobia": 0.9392,
+            "tension": 0.9385,
+            "spaciousness": 0.8989,
+            "warmth": 0.8847,
+            "lyricism": 0.8691,
+            "kinetic": 0.8576,
+            "luminosity": 0.5409
+          },
+          "prosody": {
+            "percussiveness": 0.7672,
+            "fluidity": 0.0,
+            "breath": 0.1389,
+            "rubato": 0.0,
+            "complexity": 0.48,
+            "word_count": 5
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 101.5,
+            "instruments": {
+              "ch1_pad_strings": 0.564,
+              "ch2_felt_piano": 0.728,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.623
+            },
+            "chord": "Bdimb911",
+            "tensions": [
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic1.jpg"
+        },
+        {
+          "index": 9,
+          "act": 2,
+          "progress": 0.213,
+          "text": "She died of the sting, and was lost to him in the Underworld.",
+          "duration_sec": 4.64,
+          "scene": {
+            "claustrophobia": 0.979,
+            "tension": 0.9648,
+            "kinetic": 0.824,
+            "spaciousness": 0.5958,
+            "lyricism": 0.5877,
+            "warmth": 0.5203,
+            "luminosity": 0.2452
+          },
+          "prosody": {
+            "percussiveness": 0.7447,
+            "fluidity": 0.4565,
+            "breath": 0.3611,
+            "rubato": 0.4231,
+            "complexity": 0.3445,
+            "word_count": 13
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 96.6,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.489,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.657,
+              "ch6_dark_pulse": 0.726
+            },
+            "chord": "Bdim",
+            "tensions": []
+          },
+          "image": "assets/pic2.jpg"
+        },
+        {
+          "index": 10,
+          "act": 2,
+          "progress": 0.234,
+          "text": "For days he wandered from his home, singing the story of his loss and his despair to the helpless passers-by.",
+          "duration_sec": 5.76,
+          "scene": {
+            "tension": 0.9888,
+            "claustrophobia": 0.9685,
+            "lyricism": 0.4513,
+            "kinetic": 0.3449,
+            "spaciousness": 0.1674,
+            "luminosity": 0.0174,
+            "warmth": 0.0016
+          },
+          "prosody": {
+            "percussiveness": 0.4023,
+            "fluidity": 0.6332,
+            "breath": 0.5833,
+            "rubato": 0.2619,
+            "complexity": 0.4194,
+            "word_count": 21
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 69.8,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.393,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.954,
+              "ch6_dark_pulse": 0.634
+            },
+            "chord": "Bdim",
+            "tensions": []
+          },
+          "image": "assets/pic2.jpg"
+        },
+        {
+          "index": 11,
+          "act": 2,
+          "progress": 0.255,
+          "text": "His grief moved the very stones in the wilderness, and roused a dumb distress in the hearts of savage beasts.",
+          "duration_sec": 5.3,
+          "scene": {
+            "tension": 0.9974,
+            "claustrophobia": 0.9793,
+            "kinetic": 0.4901,
+            "lyricism": 0.1172,
+            "spaciousness": 0.0562,
+            "luminosity": 0.0028,
+            "warmth": 0.0001
+          },
+          "prosody": {
+            "percussiveness": 0.5177,
+            "fluidity": 0.6136,
+            "breath": 0.5556,
+            "rubato": 0.275,
+            "complexity": 0.4646,
+            "word_count": 20
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 80.0,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.25,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.968,
+              "ch6_dark_pulse": 0.719
+            },
+            "chord": "Bdim",
+            "tensions": []
+          },
+          "image": "assets/pic2.jpg"
+        },
+        {
+          "index": 12,
+          "act": 2,
+          "progress": 0.277,
+          "text": "Even the gods on Mount Olympus gave ear, but they held no power over the darkness of Hades.",
+          "duration_sec": 5.61,
+          "scene": {
+            "tension": 0.9844,
+            "claustrophobia": 0.9831,
+            "kinetic": 0.8381,
+            "lyricism": 0.8137,
+            "warmth": 0.787,
+            "spaciousness": 0.6059,
+            "luminosity": 0.0112
+          },
+          "prosody": {
+            "percussiveness": 0.6019,
+            "fluidity": 0.3611,
+            "breath": 0.5,
+            "rubato": 0.3056,
+            "complexity": 0.4234,
+            "word_count": 18
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 95.3,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.654,
+              "ch6_dark_pulse": 0.677
+            },
+            "chord": "Bdimb9",
+            "tensions": [
+              "b9"
+            ]
+          },
+          "image": "assets/pic2.jpg"
+        },
+        {
+          "index": 13,
+          "act": 2,
+          "progress": 0.298,
+          "text": "Wherever Orpheus wandered with his lyre, no one had the will to forbid him entrance; and at length he found unguarded that very cave that leads to the Underworld where Pluto rules the spirits of the dead.",
+          "duration_sec": 9.01,
+          "scene": {
+            "tension": 0.9863,
+            "lyricism": 0.9681,
+            "warmth": 0.949,
+            "claustrophobia": 0.9431,
+            "luminosity": 0.9063,
+            "kinetic": 0.8864,
+            "spaciousness": 0.6204
+          },
+          "prosody": {
+            "percussiveness": 0.6229,
+            "fluidity": 0.314,
+            "breath": 1.0,
+            "rubato": 0.3568,
+            "complexity": 0.4809,
+            "word_count": 37
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 93.5,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.781,
+              "ch3_marimba_bright": 0.57,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.603
+            },
+            "chord": "Bdim7b9",
+            "tensions": [
+              "7",
+              "b9"
+            ]
+          },
+          "image": "assets/pic2.jpg"
+        },
+        {
+          "index": 14,
+          "act": 2,
+          "progress": 0.319,
+          "text": "He went down without fear.",
+          "duration_sec": 3.2,
+          "scene": {
+            "spaciousness": 0.8735,
+            "lyricism": 0.8372,
+            "warmth": 0.8368,
+            "luminosity": 0.6283,
+            "kinetic": 0.3283,
+            "claustrophobia": 0.2155,
+            "tension": 0.0101
+          },
+          "prosody": {
+            "percussiveness": 0.5026,
+            "fluidity": 0.4242,
+            "breath": 0.1389,
+            "rubato": 0.0,
+            "complexity": 0.48,
+            "word_count": 5
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 81.1,
+            "instruments": {
+              "ch1_pad_strings": 0.791,
+              "ch2_felt_piano": 0.782,
+              "ch3_marimba_bright": 0.725,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.0
+            },
+            "chord": "Bdimb911",
+            "tensions": [
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic2.jpg"
+        },
+        {
+          "index": 15,
+          "act": 2,
+          "progress": 0.34,
+          "text": "The fire in his living heart found him a way through the gloom of that place.",
+          "duration_sec": 4.37,
+          "scene": {
+            "tension": 0.9681,
+            "claustrophobia": 0.9585,
+            "kinetic": 0.121,
+            "lyricism": 0.0509,
+            "warmth": 0.0101,
+            "spaciousness": 0.0096,
+            "luminosity": 0.0002
+          },
+          "prosody": {
+            "percussiveness": 0.4463,
+            "fluidity": 0.1759,
+            "breath": 0.4444,
+            "rubato": 0.0,
+            "complexity": 0.3862,
+            "word_count": 16
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 69.2,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.252,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.94,
+              "ch6_dark_pulse": 0.548
+            },
+            "chord": "Bdim",
+            "tensions": []
+          },
+          "image": "assets/pic2.jpg"
+        },
+        {
+          "index": 16,
+          "act": 3,
+          "progress": 0.362,
+          "text": "He crossed the Styx, the black river that the gods name as their most sacred oath.",
+          "duration_sec": 5.24,
+          "scene": {
+            "tension": 0.9762,
+            "claustrophobia": 0.9518,
+            "kinetic": 0.8574,
+            "lyricism": 0.7526,
+            "spaciousness": 0.7433,
+            "luminosity": 0.0929,
+            "warmth": 0.0589
+          },
+          "prosody": {
+            "percussiveness": 0.7265,
+            "fluidity": 0.0979,
+            "breath": 0.4444,
+            "rubato": 0.3438,
+            "complexity": 0.4107,
+            "word_count": 16
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 88.4,
+            "instruments": {
+              "ch1_pad_strings": 0.47,
+              "ch2_felt_piano": 0.0,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.895,
+              "ch6_dark_pulse": 0.878
+            },
+            "chord": "Em11",
+            "tensions": [
+              "11"
+            ]
+          },
+          "image": "assets/pic3.jpg"
+        },
+        {
+          "index": 17,
+          "act": 3,
+          "progress": 0.383,
+          "text": "Charon, the harsh old ferryman who takes the Shades across, forgot to ask of him the coin that every soul must pay.",
+          "duration_sec": 6.01,
+          "scene": {
+            "tension": 0.9766,
+            "claustrophobia": 0.9625,
+            "spaciousness": 0.8402,
+            "kinetic": 0.8264,
+            "lyricism": 0.3589,
+            "luminosity": 0.1506,
+            "warmth": 0.0289
+          },
+          "prosody": {
+            "percussiveness": 0.3602,
+            "fluidity": 0.3576,
+            "breath": 0.6111,
+            "rubato": 0.5,
+            "complexity": 0.4364,
+            "word_count": 22
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 86.0,
+            "instruments": {
+              "ch1_pad_strings": 0.419,
+              "ch2_felt_piano": 0.0,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.9,
+              "ch6_dark_pulse": 0.795
+            },
+            "chord": "Em11",
+            "tensions": [
+              "11"
+            ]
+          },
+          "image": "assets/pic3.jpg"
+        },
+        {
+          "index": 18,
+          "act": 3,
+          "progress": 0.404,
+          "text": "For Orpheus sang.",
+          "duration_sec": 2.86,
+          "scene": {
+            "claustrophobia": 0.8537,
+            "warmth": 0.8391,
+            "lyricism": 0.8324,
+            "tension": 0.8322,
+            "spaciousness": 0.8275,
+            "kinetic": 0.6819,
+            "luminosity": 0.5307
+          },
+          "prosody": {
+            "percussiveness": 0.2381,
+            "fluidity": 0.8571,
+            "breath": 0.0833,
+            "rubato": 0.0,
+            "complexity": 0.5667,
+            "word_count": 3
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 89.8,
+            "instruments": {
+              "ch1_pad_strings": 0.749,
+              "ch2_felt_piano": 0.749,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.442,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.0
+            },
+            "chord": "Em7b911",
+            "tensions": [
+              "7",
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic3.jpg"
+        },
+        {
+          "index": 19,
+          "act": 3,
+          "progress": 0.426,
+          "text": "Here was a human singer, and he sang of things that grow in every human heart, youth and love and death, the sweetness of the Earth, and the bitterness of losing aught that is dear to us.",
+          "duration_sec": 8.33,
+          "scene": {
+            "tension": 0.8174,
+            "kinetic": 0.0539,
+            "lyricism": 0.0242,
+            "warmth": 0.0126,
+            "luminosity": 0.0096,
+            "claustrophobia": 0.0053,
+            "spaciousness": 0.0027
+          },
+          "prosody": {
+            "percussiveness": 0.586,
+            "fluidity": 0.3101,
+            "breath": 1.0,
+            "rubato": 0.5946,
+            "complexity": 0.3477,
+            "word_count": 37
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 64.6,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.357,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.594,
+              "ch6_dark_pulse": 0.72
+            },
+            "chord": "Em",
+            "tensions": []
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 20,
+          "act": 3,
+          "progress": 0.447,
+          "text": "Now the dead, when they go to the Underworld, drink of the pool of Lethe; and forgetfulness of all that has passed comes upon them like a sleep, and they lose their longing for the world, they lose their memory of pain, and live content with that cool twilight.",
+          "duration_sec": 11.22,
+          "scene": {
+            "tension": 0.9204,
+            "lyricism": 0.8692,
+            "claustrophobia": 0.8187,
+            "warmth": 0.8109,
+            "spaciousness": 0.5387,
+            "kinetic": 0.036,
+            "luminosity": 0.0205
+          },
+          "prosody": {
+            "percussiveness": 0.6311,
+            "fluidity": 0.3433,
+            "breath": 1.0,
+            "rubato": 0.7184,
+            "complexity": 0.3879,
+            "word_count": 49
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 65.6,
+            "instruments": {
+              "ch1_pad_strings": 0.512,
+              "ch2_felt_piano": 0.809,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.483,
+              "ch6_dark_pulse": 0.0
+            },
+            "chord": "Emb9",
+            "tensions": [
+              "b9"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 21,
+          "act": 3,
+          "progress": 0.468,
+          "text": "But not the pool of Lethe itself could withstand the song of Orpheus; and in the hearts of the Shades all the old dreams awoke wondering.",
+          "duration_sec": 6.95,
+          "scene": {
+            "tension": 0.9674,
+            "claustrophobia": 0.9144,
+            "warmth": 0.8895,
+            "lyricism": 0.7982,
+            "kinetic": 0.7553,
+            "luminosity": 0.7018,
+            "spaciousness": 0.548
+          },
+          "prosody": {
+            "percussiveness": 0.7071,
+            "fluidity": 0.314,
+            "breath": 0.7222,
+            "rubato": 0.2962,
+            "complexity": 0.4049,
+            "word_count": 26
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 93.8,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.529,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.602
+            },
+            "chord": "Emb9",
+            "tensions": [
+              "b9"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 22,
+          "act": 3,
+          "progress": 0.489,
+          "text": "They remembered once more the life of men on Earth, the glory of the sun and moon, the sweetness of new grass, the warmth of their homes, all the old joy and grief that they had known.",
+          "duration_sec": 9.11,
+          "scene": {
+            "tension": 0.8987,
+            "lyricism": 0.8978,
+            "warmth": 0.6201,
+            "claustrophobia": 0.3902,
+            "luminosity": 0.2714,
+            "kinetic": 0.0321,
+            "spaciousness": 0.0008
+          },
+          "prosody": {
+            "percussiveness": 0.3768,
+            "fluidity": 0.4666,
+            "breath": 1.0,
+            "rubato": 0.5946,
+            "complexity": 0.3232,
+            "word_count": 37
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 59.5,
+            "instruments": {
+              "ch1_pad_strings": 0.398,
+              "ch2_felt_piano": 0.758,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.29,
+              "ch6_dark_pulse": 0.0
+            },
+            "chord": "Emb9",
+            "tensions": [
+              "b9"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 23,
+          "act": 3,
+          "progress": 0.511,
+          "text": "And they wept.",
+          "duration_sec": 2.73,
+          "scene": {
+            "claustrophobia": 0.895,
+            "tension": 0.813,
+            "spaciousness": 0.7638,
+            "lyricism": 0.6935,
+            "kinetic": 0.451,
+            "luminosity": 0.1326,
+            "warmth": 0.0194
+          },
+          "prosody": {
+            "percussiveness": 1.0,
+            "fluidity": 0.0,
+            "breath": 0.0833,
+            "rubato": 0.0,
+            "complexity": 0.381,
+            "word_count": 3
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 81.7,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.474,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.794,
+              "ch6_dark_pulse": 0.727
+            },
+            "chord": "Em11",
+            "tensions": [
+              "11"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 24,
+          "act": 3,
+          "progress": 0.532,
+          "text": "Even the Furies were moved to pity.",
+          "duration_sec": 3.54,
+          "scene": {
+            "claustrophobia": 0.9527,
+            "tension": 0.9434,
+            "lyricism": 0.8385,
+            "spaciousness": 0.8057,
+            "warmth": 0.7989,
+            "kinetic": 0.7248,
+            "luminosity": 0.4917
+          },
+          "prosody": {
+            "percussiveness": 0.4365,
+            "fluidity": 0.3701,
+            "breath": 0.1944,
+            "rubato": 0.0,
+            "complexity": 0.4429,
+            "word_count": 7
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 92.0,
+            "instruments": {
+              "ch1_pad_strings": 0.614,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.54
+            },
+            "chord": "Emb911",
+            "tensions": [
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 25,
+          "act": 3,
+          "progress": 0.553,
+          "text": "Those, too, who were suffering punishment for evil deeds ceased to be tormented for themselves, and grieved only for the innocent Orpheus who had lost Eurydice.",
+          "duration_sec": 7.25,
+          "scene": {
+            "tension": 0.8804,
+            "lyricism": 0.8704,
+            "claustrophobia": 0.7594,
+            "warmth": 0.275,
+            "kinetic": 0.2208,
+            "spaciousness": 0.1654,
+            "luminosity": 0.1413
+          },
+          "prosody": {
+            "percussiveness": 0.4198,
+            "fluidity": 0.4705,
+            "breath": 0.7222,
+            "rubato": 0.6346,
+            "complexity": 0.5953,
+            "word_count": 26
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 63.7,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.664,
+              "ch6_dark_pulse": 0.477
+            },
+            "chord": "Em7",
+            "tensions": [
+              "7"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 26,
+          "act": 4,
+          "progress": 0.574,
+          "text": "So, among a crowd of eager ghosts, Orpheus came, singing with all his heart, before the king and queen of Hades.",
+          "duration_sec": 6.65,
+          "scene": {
+            "tension": 0.9813,
+            "claustrophobia": 0.9656,
+            "warmth": 0.9487,
+            "kinetic": 0.8873,
+            "lyricism": 0.8673,
+            "spaciousness": 0.7082,
+            "luminosity": 0.4741
+          },
+          "prosody": {
+            "percussiveness": 0.4662,
+            "fluidity": 0.3197,
+            "breath": 0.5833,
+            "rubato": 1.0,
+            "complexity": 0.4527,
+            "word_count": 21
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 96.2,
+            "instruments": {
+              "ch1_pad_strings": 0.552,
+              "ch2_felt_piano": 0.732,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.567
+            },
+            "chord": "Bdimb911",
+            "tensions": [
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 27,
+          "act": 4,
+          "progress": 0.596,
+          "text": "And the queen Persephone wept as she listened and grew homesick, remembering the fields of Enna and the growing of the wheat, and her own beautiful mother, Demeter.",
+          "duration_sec": 7.66,
+          "scene": {
+            "tension": 0.9901,
+            "lyricism": 0.9885,
+            "claustrophobia": 0.9821,
+            "kinetic": 0.7125,
+            "warmth": 0.6044,
+            "luminosity": 0.4189,
+            "spaciousness": 0.3543
+          },
+          "prosody": {
+            "percussiveness": 0.5723,
+            "fluidity": 0.3787,
+            "breath": 0.7778,
+            "rubato": 0.5893,
+            "complexity": 0.4946,
+            "word_count": 28
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 84.0,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.733,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.59,
+              "ch6_dark_pulse": 0.631
+            },
+            "chord": "Bdim7b9",
+            "tensions": [
+              "7",
+              "b9"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 28,
+          "act": 4,
+          "progress": 0.617,
+          "text": "Then Hades gave way.",
+          "duration_sec": 2.84,
+          "scene": {
+            "tension": 0.9463,
+            "claustrophobia": 0.8941,
+            "kinetic": 0.8348,
+            "spaciousness": 0.7265,
+            "lyricism": 0.62,
+            "warmth": 0.455,
+            "luminosity": 0.2044
+          },
+          "prosody": {
+            "percussiveness": 0.4861,
+            "fluidity": 0.0455,
+            "breath": 0.1111,
+            "rubato": 0.0,
+            "complexity": 0.4429,
+            "word_count": 4
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 94.6,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.536,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.679,
+              "ch6_dark_pulse": 0.72
+            },
+            "chord": "Bdim11",
+            "tensions": [
+              "11"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 29,
+          "act": 4,
+          "progress": 0.638,
+          "text": "They called Eurydice and she came, like a young guest unused to the darkness of the Underworld.",
+          "duration_sec": 5.26,
+          "scene": {
+            "tension": 0.9656,
+            "claustrophobia": 0.9553,
+            "kinetic": 0.8044,
+            "warmth": 0.7173,
+            "lyricism": 0.6058,
+            "spaciousness": 0.3061,
+            "luminosity": 0.0103
+          },
+          "prosody": {
+            "percussiveness": 0.5988,
+            "fluidity": 0.1488,
+            "breath": 0.4722,
+            "rubato": 0.3235,
+            "complexity": 0.5206,
+            "word_count": 17
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 95.9,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.68,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.706,
+              "ch6_dark_pulse": 0.72
+            },
+            "chord": "Bdim7b9",
+            "tensions": [
+              "7",
+              "b9"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 30,
+          "act": 4,
+          "progress": 0.66,
+          "text": "She was to return with Orpheus, but on one condition.",
+          "duration_sec": 4.51,
+          "scene": {
+            "tension": 0.948,
+            "claustrophobia": 0.9389,
+            "lyricism": 0.912,
+            "kinetic": 0.8759,
+            "spaciousness": 0.8747,
+            "warmth": 0.8676,
+            "luminosity": 0.7558
+          },
+          "prosody": {
+            "percussiveness": 0.5026,
+            "fluidity": 0.316,
+            "breath": 0.2778,
+            "rubato": 0.55,
+            "complexity": 0.48,
+            "word_count": 10
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 97.0,
+            "instruments": {
+              "ch1_pad_strings": 0.65,
+              "ch2_felt_piano": 0.739,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.581
+            },
+            "chord": "Bdimb911",
+            "tensions": [
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 31,
+          "act": 4,
+          "progress": 0.681,
+          "text": "If he turned to look at her once before they reached the upper air, he must lose her again and go back to the world alone.",
+          "duration_sec": 6.48,
+          "scene": {
+            "tension": 0.978,
+            "claustrophobia": 0.9422,
+            "kinetic": 0.8597,
+            "spaciousness": 0.4951,
+            "warmth": 0.3648,
+            "lyricism": 0.3425,
+            "luminosity": 0.0346
+          },
+          "prosody": {
+            "percussiveness": 0.614,
+            "fluidity": 0.0096,
+            "breath": 0.7222,
+            "rubato": 0.2115,
+            "complexity": 0.3247,
+            "word_count": 26
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 94.1,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.337,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.768,
+              "ch6_dark_pulse": 0.763
+            },
+            "chord": "Bdim",
+            "tensions": []
+          },
+          "image": "assets/pic4.jpg"
+        },
+        {
+          "index": 32,
+          "act": 5,
+          "progress": 0.702,
+          "text": "Rapt with joy, the happy Orpheus hastened on the way, thinking only of Eurydice, who was following him.",
+          "duration_sec": 6.05,
+          "scene": {
+            "kinetic": 0.9889,
+            "warmth": 0.9707,
+            "spaciousness": 0.8812,
+            "luminosity": 0.8569,
+            "lyricism": 0.834,
+            "claustrophobia": 0.706,
+            "tension": 0.136
+          },
+          "prosody": {
+            "percussiveness": 0.4607,
+            "fluidity": 0.184,
+            "breath": 0.5,
+            "rubato": 0.9167,
+            "complexity": 0.5266,
+            "word_count": 18
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 100.8,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.726,
+              "ch3_marimba_bright": 0.806,
+              "ch4_harp_glass": 0.648,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.0
+            },
+            "chord": "Bdim7b911",
+            "tensions": [
+              "7",
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic5.jpg"
+        },
+        {
+          "index": 33,
+          "act": 5,
+          "progress": 0.723,
+          "text": "Past Lethe, across the Styx they went, he and his lovely wife, still silent as a Shade.",
+          "duration_sec": 6.04,
+          "scene": {
+            "tension": 0.9785,
+            "lyricism": 0.9722,
+            "claustrophobia": 0.9677,
+            "spaciousness": 0.1091,
+            "kinetic": 0.0713,
+            "warmth": 0.0011,
+            "luminosity": 0.0002
+          },
+          "prosody": {
+            "percussiveness": 0.3566,
+            "fluidity": 0.4695,
+            "breath": 0.4722,
+            "rubato": 0.9706,
+            "complexity": 0.4319,
+            "word_count": 17
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 56.0,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.656,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.953,
+              "ch6_dark_pulse": 0.516
+            },
+            "chord": "Bdim",
+            "tensions": []
+          },
+          "image": "assets/pic5.jpg"
+        },
+        {
+          "index": 34,
+          "act": 5,
+          "progress": 0.745,
+          "text": "But the place was full of gloom, the silence weighed upon him, he had not seen her for so long; her footsteps made no sound; and he could hardly believe the miracle, for Pluto seldom relents.",
+          "duration_sec": 9.13,
+          "scene": {
+            "tension": 0.9974,
+            "claustrophobia": 0.996,
+            "lyricism": 0.8779,
+            "spaciousness": 0.0005,
+            "kinetic": 0.0002,
+            "warmth": 0.0001,
+            "luminosity": 0.0001
+          },
+          "prosody": {
+            "percussiveness": 0.4074,
+            "fluidity": 0.4545,
+            "breath": 1.0,
+            "rubato": 0.8861,
+            "complexity": 0.4252,
+            "word_count": 36
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 56.0,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.625,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.977,
+              "ch6_dark_pulse": 0.509
+            },
+            "chord": "Bdim",
+            "tensions": []
+          },
+          "image": "assets/pic5.jpg"
+        },
+        {
+          "index": 35,
+          "act": 5,
+          "progress": 0.766,
+          "text": "When the first gleam of upper daylight broke through the cleft to the dismal world, he forgot all, save that he must know if she still followed.",
+          "duration_sec": 7.17,
+          "scene": {
+            "tension": 0.9844,
+            "claustrophobia": 0.9751,
+            "kinetic": 0.7797,
+            "lyricism": 0.7686,
+            "warmth": 0.475,
+            "spaciousness": 0.1534,
+            "luminosity": 0.0878
+          },
+          "prosody": {
+            "percussiveness": 0.7005,
+            "fluidity": 0.4506,
+            "breath": 0.75,
+            "rubato": 0.4074,
+            "complexity": 0.4521,
+            "word_count": 27
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 88.8,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.588,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.725,
+              "ch6_dark_pulse": 0.721
+            },
+            "chord": "Bdim",
+            "tensions": []
+          },
+          "image": "assets/pic5.jpg"
+        },
+        {
+          "index": 36,
+          "act": 5,
+          "progress": 0.787,
+          "text": "He turned to see her face, and the promise was broken!",
+          "duration_sec": 4.32,
+          "scene": {
+            "tension": 0.9588,
+            "claustrophobia": 0.9303,
+            "warmth": 0.8015,
+            "kinetic": 0.7942,
+            "spaciousness": 0.6332,
+            "lyricism": 0.5565,
+            "luminosity": 0.2783
+          },
+          "prosody": {
+            "percussiveness": 0.5026,
+            "fluidity": 0.316,
+            "breath": 0.3056,
+            "rubato": 0.5,
+            "complexity": 0.4091,
+            "word_count": 11
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 97.5,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.711,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.621,
+              "ch6_dark_pulse": 0.72
+            },
+            "chord": "Bdimb9",
+            "tensions": [
+              "b9"
+            ]
+          },
+          "image": "assets/pic6.jpg"
+        },
+        {
+          "index": 37,
+          "act": 5,
+          "progress": 0.809,
+          "text": "She smiled at him forgivingly, but it was too late.",
+          "duration_sec": 4.45,
+          "scene": {
+            "claustrophobia": 0.9293,
+            "tension": 0.9179,
+            "warmth": 0.9044,
+            "spaciousness": 0.8886,
+            "kinetic": 0.8575,
+            "lyricism": 0.8481,
+            "luminosity": 0.6909
+          },
+          "prosody": {
+            "percussiveness": 0.6944,
+            "fluidity": 0.3864,
+            "breath": 0.2778,
+            "rubato": 0.55,
+            "complexity": 0.4429,
+            "word_count": 10
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 100.0,
+            "instruments": {
+              "ch1_pad_strings": 0.655,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.597
+            },
+            "chord": "Bdimb911",
+            "tensions": [
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic6.jpg"
+        },
+        {
+          "index": 38,
+          "act": 5,
+          "progress": 0.83,
+          "text": "He stretched out his arms to take her, but she faded from them, as the bright snow, that none may keep, melts in our very hands.",
+          "duration_sec": 7.46,
+          "scene": {
+            "tension": 0.966,
+            "lyricism": 0.9371,
+            "warmth": 0.9119,
+            "claustrophobia": 0.8818,
+            "spaciousness": 0.8391,
+            "kinetic": 0.724,
+            "luminosity": 0.0378
+          },
+          "prosody": {
+            "percussiveness": 0.6916,
+            "fluidity": 0.3006,
+            "breath": 0.7222,
+            "rubato": 0.8462,
+            "complexity": 0.4,
+            "word_count": 26
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 91.2,
+            "instruments": {
+              "ch1_pad_strings": 0.651,
+              "ch2_felt_piano": 0.763,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.559
+            },
+            "chord": "Bdimb911",
+            "tensions": [
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic6.jpg"
+        },
+        {
+          "index": 39,
+          "act": 5,
+          "progress": 0.851,
+          "text": "A murmur of farewell came to his ears,no more.",
+          "duration_sec": 4.31,
+          "scene": {
+            "tension": 0.9176,
+            "claustrophobia": 0.8892,
+            "warmth": 0.7176,
+            "lyricism": 0.6966,
+            "kinetic": 0.5842,
+            "spaciousness": 0.3964,
+            "luminosity": 0.0423
+          },
+          "prosody": {
+            "percussiveness": 0.0,
+            "fluidity": 1.0,
+            "breath": 0.2778,
+            "rubato": 0.55,
+            "complexity": 0.3686,
+            "word_count": 10
+          },
+          "music": {
+            "mode": "locrian",
+            "bpm": 82.2,
+            "instruments": {
+              "ch1_pad_strings": 0.608,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.635,
+              "ch6_dark_pulse": 0.0
+            },
+            "chord": "Bdimb9",
+            "tensions": [
+              "b9"
+            ]
+          },
+          "image": "assets/pic6.jpg"
+        },
+        {
+          "index": 40,
+          "act": 6,
+          "progress": 0.872,
+          "text": "She was gone.",
+          "duration_sec": 2.74,
+          "scene": {
+            "tension": 0.9301,
+            "kinetic": 0.8958,
+            "spaciousness": 0.8853,
+            "claustrophobia": 0.8318,
+            "warmth": 0.7779,
+            "lyricism": 0.7,
+            "luminosity": 0.5527
+          },
+          "prosody": {
+            "percussiveness": 0.0,
+            "fluidity": 0.7273,
+            "breath": 0.0833,
+            "rubato": 0.0,
+            "complexity": 0.319,
+            "word_count": 3
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 94.5,
+            "instruments": {
+              "ch1_pad_strings": 0.72,
+              "ch2_felt_piano": 0.606,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.516
+            },
+            "chord": "Emb911",
+            "tensions": [
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic6.jpg"
+        },
+        {
+          "index": 41,
+          "act": 6,
+          "progress": 0.894,
+          "text": "He would have followed, but Charon, now on guard, drove him back.",
+          "duration_sec": 5.11,
+          "scene": {
+            "tension": 0.9765,
+            "claustrophobia": 0.9717,
+            "kinetic": 0.872,
+            "warmth": 0.8626,
+            "lyricism": 0.854,
+            "spaciousness": 0.7624,
+            "luminosity": 0.6978
+          },
+          "prosody": {
+            "percussiveness": 0.4444,
+            "fluidity": 0.3636,
+            "breath": 0.3333,
+            "rubato": 1.0,
+            "complexity": 0.4738,
+            "word_count": 12
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 96.4,
+            "instruments": {
+              "ch1_pad_strings": 0.588,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.587
+            },
+            "chord": "Emb911",
+            "tensions": [
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic6.jpg"
+        },
+        {
+          "index": 42,
+          "act": 6,
+          "progress": 0.915,
+          "text": "Seven days he lingered there between the worlds of life and death, but after the broken promise, Hades would not listen to his song.",
+          "duration_sec": 6.75,
+          "scene": {
+            "tension": 0.9884,
+            "claustrophobia": 0.9754,
+            "lyricism": 0.8335,
+            "warmth": 0.668,
+            "spaciousness": 0.3503,
+            "kinetic": 0.2169,
+            "luminosity": 0.1713
+          },
+          "prosody": {
+            "percussiveness": 0.7023,
+            "fluidity": 0.4099,
+            "breath": 0.6667,
+            "rubato": 0.4583,
+            "complexity": 0.5057,
+            "word_count": 24
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 73.4,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.761,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.619,
+              "ch6_dark_pulse": 0.452
+            },
+            "chord": "Em7b9",
+            "tensions": [
+              "7",
+              "b9"
+            ]
+          },
+          "image": "assets/pic7.jpg"
+        },
+        {
+          "index": 43,
+          "act": 6,
+          "progress": 0.936,
+          "text": "Back to the Earth he wandered, though it was sweet to him no longer.",
+          "duration_sec": 4.88,
+          "scene": {
+            "tension": 0.9774,
+            "claustrophobia": 0.877,
+            "lyricism": 0.6892,
+            "kinetic": 0.4636,
+            "warmth": 0.3949,
+            "luminosity": 0.1025,
+            "spaciousness": 0.0023
+          },
+          "prosody": {
+            "percussiveness": 0.8071,
+            "fluidity": 0.024,
+            "breath": 0.3889,
+            "rubato": 0.3929,
+            "complexity": 0.3781,
+            "word_count": 14
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 82.7,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.574,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.72,
+              "ch6_dark_pulse": 0.658
+            },
+            "chord": "Em",
+            "tensions": []
+          },
+          "image": "assets/pic7.jpg"
+        },
+        {
+          "index": 44,
+          "act": 6,
+          "progress": 0.957,
+          "text": "He died young, singing to the last, and round about the place where his body rested, nightingales nested in the trees.",
+          "duration_sec": 6.57,
+          "scene": {
+            "lyricism": 0.9449,
+            "claustrophobia": 0.9381,
+            "tension": 0.928,
+            "warmth": 0.9034,
+            "kinetic": 0.5199,
+            "spaciousness": 0.4905,
+            "luminosity": 0.2027
+          },
+          "prosody": {
+            "percussiveness": 0.922,
+            "fluidity": 0.0696,
+            "breath": 0.5833,
+            "rubato": 0.7857,
+            "complexity": 0.498,
+            "word_count": 21
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 88.3,
+            "instruments": {
+              "ch1_pad_strings": 0.38,
+              "ch2_felt_piano": 0.819,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.457,
+              "ch6_dark_pulse": 0.519
+            },
+            "chord": "Em7b9",
+            "tensions": [
+              "7",
+              "b9"
+            ]
+          },
+          "image": "assets/pic7.jpg"
+        },
+        {
+          "index": 45,
+          "act": 6,
+          "progress": 0.979,
+          "text": "His lyre was set among the stars; and he himself went down to join Eurydice, unforbidden.",
+          "duration_sec": 5.75,
+          "scene": {
+            "tension": 0.9713,
+            "lyricism": 0.9469,
+            "warmth": 0.9405,
+            "spaciousness": 0.9051,
+            "kinetic": 0.8496,
+            "claustrophobia": 0.7311,
+            "luminosity": 0.5225
+          },
+          "prosody": {
+            "percussiveness": 0.3834,
+            "fluidity": 0.5736,
+            "breath": 0.4444,
+            "rubato": 0.825,
+            "complexity": 0.5241,
+            "word_count": 16
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 94.0,
+            "instruments": {
+              "ch1_pad_strings": 0.783,
+              "ch2_felt_piano": 0.786,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.0,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.533
+            },
+            "chord": "Em7b911",
+            "tensions": [
+              "7",
+              "b9",
+              "11"
+            ]
+          },
+          "image": "assets/pic7.jpg"
+        },
+        {
+          "index": 46,
+          "act": 6,
+          "progress": 1.0,
+          "text": "Those two had no need of Lethe, for their life on earth had been wholly fair, and now that they are together they no longer own a sorrow.",
+          "duration_sec": 7.39,
+          "scene": {
+            "warmth": 0.8494,
+            "lyricism": 0.8374,
+            "tension": 0.792,
+            "spaciousness": 0.6739,
+            "kinetic": 0.637,
+            "luminosity": 0.5616,
+            "claustrophobia": 0.155
+          },
+          "prosody": {
+            "percussiveness": 0.379,
+            "fluidity": 0.3534,
+            "breath": 0.7778,
+            "rubato": 0.3929,
+            "complexity": 0.3722,
+            "word_count": 28
+          },
+          "music": {
+            "mode": "phrygian",
+            "bpm": 84.6,
+            "instruments": {
+              "ch1_pad_strings": 0.704,
+              "ch2_felt_piano": 0.72,
+              "ch3_marimba_bright": 0.0,
+              "ch4_harp_glass": 0.544,
+              "ch5_reese_bass": 0.0,
+              "ch6_dark_pulse": 0.0
+            },
+            "chord": "Emb9",
+            "tensions": [
+              "b9"
+            ]
+          },
+          "image": "assets/pic7.jpg"
+        }
+      ]
+    }
+  ]
+}
